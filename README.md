@@ -19,12 +19,8 @@ As soon as the accident is detected the location of the driver is conveyed to ho
 </p>
 
 
-### Car Model For Showing Working Demo
 
 
-<p align="center">
-  <img width="50%" height="50%" src="https://github.com/krishnapatil1406/Accident-Detection-with-GPS-Tracking-and-Messaging-System/blob/master/Images/model.jpg">
-</p>
 
 
 
